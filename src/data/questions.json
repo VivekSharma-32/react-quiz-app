@@ -1,0 +1,222 @@
+[
+    {
+        "id": 1,
+        "question": "What is React primarily used for?",
+        "options": [
+            "Building UI",
+            "Database Management",
+            "Operating Systems",
+            "Machine Learning"
+        ],
+        "answer": "Building UI"
+    },
+    {
+        "id": 2,
+        "question": "Which hook is used to manage state in a functional component?",
+        "options": [
+            "useEffect",
+            "useState",
+            "useRef",
+            "useReducer"
+        ],
+        "answer": "useState"
+    },
+    {
+        "id": 3,
+        "question": "Which method is used to render React components to the DOM?",
+        "options": [
+            "React.mount()",
+            "React.render()",
+            "ReactDOM.render()",
+            "renderComponent()"
+        ],
+        "answer": "ReactDOM.render()"
+    },
+    {
+        "id": 4,
+        "question": "JSX stands for?",
+        "options": [
+            "Java Syntax XML",
+            "JavaScript XML",
+            "JSON XML",
+            "Java Extended Syntax"
+        ],
+        "answer": "JavaScript XML"
+    },
+    {
+        "id": 5,
+        "question": "Which hook is used for side effects?",
+        "options": [
+            "useState",
+            "useEffect",
+            "useMemo",
+            "useCallback"
+        ],
+        "answer": "useEffect"
+    },
+    {
+        "id": 6,
+        "question": "React is developed by?",
+        "options": [
+            "Google",
+            "Facebook",
+            "Microsoft",
+            "Twitter"
+        ],
+        "answer": "Facebook"
+    },
+    {
+        "id": 7,
+        "question": "Which hook is used to access DOM elements?",
+        "options": [
+            "useDOM",
+            "useRef",
+            "useState",
+            "useReducer"
+        ],
+        "answer": "useRef"
+    },
+    {
+        "id": 8,
+        "question": "Props in React are?",
+        "options": [
+            "Immutable",
+            "Mutable",
+            "Functions",
+            "Hooks"
+        ],
+        "answer": "Immutable"
+    },
+    {
+        "id": 9,
+        "question": "Which command creates a new React app?",
+        "options": [
+            "npm create react",
+            "npx create-react-app",
+            "npm install react",
+            "react-new-app"
+        ],
+        "answer": "npx create-react-app"
+    },
+    {
+        "id": 10,
+        "question": "What does useMemo help with?",
+        "options": [
+            "State updates",
+            "Avoiding unnecessary re-renders",
+            "DOM manipulation",
+            "Fetching data"
+        ],
+        "answer": "Avoiding unnecessary re-renders"
+    },
+    {
+        "id": 11,
+        "question": "React components must return?",
+        "options": [
+            "Strings",
+            "Numbers",
+            "JSX",
+            "HTML files"
+        ],
+        "answer": "JSX"
+    },
+    {
+        "id": 12,
+        "question": "Which hook is used for performance optimization?",
+        "options": [
+            "useCallback",
+            "useState",
+            "useEffect",
+            "useRef"
+        ],
+        "answer": "useCallback"
+    },
+    {
+        "id": 13,
+        "question": "Virtual DOM is?",
+        "options": [
+            "Browser DOM copy",
+            "In-memory DOM representation",
+            "Physical DOM",
+            "Mobile UI Designer"
+        ],
+        "answer": "In-memory DOM representation"
+    },
+    {
+        "id": 14,
+        "question": "Which lifecycle method is used in class components to fetch data?",
+        "options": [
+            "componentDidMount",
+            "componentWillUnmount",
+            "render",
+            "constructor"
+        ],
+        "answer": "componentDidMount"
+    },
+    {
+        "id": 15,
+        "question": "React uses which architecture?",
+        "options": [
+            "MVC",
+            "MVVM",
+            "Component-based",
+            "Layered"
+        ],
+        "answer": "Component-based"
+    },
+    {
+        "id": 16,
+        "question": "Which hook is used for context API?",
+        "options": [
+            "useState",
+            "useContext",
+            "useEffect",
+            "useMemo"
+        ],
+        "answer": "useContext"
+    },
+    {
+        "id": 17,
+        "question": "Keys in React help with?",
+        "options": [
+            "Styling",
+            "Identifying unique elements",
+            "State management",
+            "Props passing"
+        ],
+        "answer": "Identifying unique elements"
+    },
+    {
+        "id": 18,
+        "question": "React Router is used for?",
+        "options": [
+            "State Management",
+            "API Calls",
+            "Navigation",
+            "Animations"
+        ],
+        "answer": "Navigation"
+    },
+    {
+        "id": 19,
+        "question": "What is the correct way to pass props?",
+        "options": [
+            "<Component props='test' />",
+            "<Component test='value' />",
+            "<Component {value} />",
+            "Component(test)"
+        ],
+        "answer": "<Component test='value' />"
+    },
+    {
+        "id": 20,
+        "question": "Which command starts a React development server?",
+        "options": [
+            "npm start",
+            "npm run build",
+            "npx serve",
+            "react-run"
+        ],
+        "answer": "npm start"
+    }
+]
